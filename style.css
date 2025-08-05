@@ -1,0 +1,107 @@
+:root {
+    --fuente-principal:  "Archivo Black", sans-serif;
+    --fuente-secundaria: "Josefin Sans", sans-serif;
+}
+
+p, a {
+    display: grid;
+    justify-content: center;
+    font-family: var(--fuente-secundaria);
+    font-size: 1.2rem;
+}
+
+
+main {
+    display: grid;
+    justify-content: center;
+    max-width: 100%;
+    margin: 1.5rem 14.5rem;
+    padding: 50px;
+    background-color:#D3D3D3;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5)
+    
+   
+}
+
+a{
+    text-decoration: underline;
+    color: rgb(167, 0, 0);
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    font-size: 1.5rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50px;
+   
+}
+
+
+section {
+    max-width: 1000px;
+    margin: auto;
+}
+
+footer {
+    background-color:#ADD8E6;
+    padding: 2rem;
+    margin-top: 2rem;
+    width: 100%;
+
+}
+
+header {
+    background-color:white;
+    padding: 1rem;
+    margin-top: 2rem;
+      width: 100%;
+
+}
+
+h1 {
+    display: grid;
+    justify-content: center;
+    font-weight: bold;
+    font-family: var(--fuente-principal);
+    color: rgb(1, 16, 44);
+    font-size: 2.5rem;
+    
+}
+
+h2{
+    display: grid;
+    justify-content: center;
+    font-weight: none;
+    width: 100%;
+    font-family: var(--fuente-secundaria);
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+button {
+    font-family: var(--fuente-secundaria);
+    margin-top: 40px;
+    margin-left: 850px;
+    padding: 1rem 0.1rem;
+    background:  white;
+    border: none;
+    border-radius: 50px;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+    
+
+}
+
